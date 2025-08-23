@@ -97,7 +97,8 @@ Backend will run at:
 
 ---
 
-## 🤝 Team  
-- **Sahil Pathan Khan** – Backend Developer  
+## 👨‍💻 Author
 
----
+Sahil Pathan – Solo Developer
+
+GitHub: Sahilpathan-tech
